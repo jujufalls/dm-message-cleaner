@@ -1,0 +1,13 @@
+{
+  "id": "local.dm-message-cleaner",
+  "name": "DM Message Cleaner",
+  "description": "Open /cleaner in a DM for private controls, scan previews and local hiding.",
+  "authors": [
+    {
+      "name": "Local plugin",
+      "id": "0"
+    }
+  ],
+  "version": "1.2.1",
+  "main": "index.js"
+}
