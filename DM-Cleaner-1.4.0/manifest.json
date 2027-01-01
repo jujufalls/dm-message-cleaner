@@ -1,0 +1,13 @@
+{
+  "id": "local.dm-message-cleaner",
+  "name": "DM Message Cleaner",
+  "description": "Open /cleaner for private buttons. Preview your messages and delete oldest first after confirmation.",
+  "authors": [
+    {
+      "name": "Local plugin",
+      "id": "0"
+    }
+  ],
+  "version": "1.4.0",
+  "main": "index.js"
+}
