@@ -1,0 +1,13 @@
+{
+	"id": "local.dm-message-cleaner",
+	"name": "DM Message Cleaner",
+	"description": "Remove your own messages or locally hide the other person's messages in a DM.",
+	"authors": [
+		{
+			"name": "Local plugin",
+			"id": "0"
+		}
+	],
+	"version": "1.1.0",
+	"main": "index.js"
+}
